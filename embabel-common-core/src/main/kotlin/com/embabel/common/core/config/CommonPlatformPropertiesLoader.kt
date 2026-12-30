@@ -27,7 +27,7 @@ import org.springframework.core.annotation.Order
  * Loads Cross-JAR properties.
  * Main use case: cross libraries properties aggregation.
  * Properties overload logic in general case is not deterministic, known limitation of JDK ClassUtils::getResources
- * @PropertySourcesee since Spring Core Framework 6.1 supports classpath* -syntax:
+ * @PropertySource since Spring Core Framework 6.1 supports classpath* -syntax:
  * <href>https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/context/annotation/PropertySource.html</href>
  */
 @Configuration

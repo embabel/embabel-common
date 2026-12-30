@@ -25,10 +25,10 @@ The Embabel Common repository provides core components, utilities, and shared de
 ## Modules
 
 - **embabel-common-dependencies**: Dependency management (BOM) for maintaining consistent library versions across all Embabel projects
-- **embabel-common-core**: Core components shared across all Embabel servcies
+- **embabel-common-core**: Core components shared across all Embabel services
 - **embabel-common-util**: Core utilities and domain primitives shared across all services
-- **embabel-common-ai**:   Embabel AI frameworkwork shared across frameworks and services.
-- **embabel-common-textio**: Text IO framework shared for Embbel internal use.
+- **embabel-common-ai**:   Embabel AI framework shared across frameworks and services.
+- **embabel-common-textio**: Text IO framework shared for Embabel internal use.
 - **embabel-common-test**: Test Framework for Embabel Modules. 
 
 ### Using in Your Project
