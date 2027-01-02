@@ -40,7 +40,7 @@ fun findAllSupertypes(clazz: Class<*>): Set<Class<*>> {
  * Finds implementations of a given interface on the classpath using Spring utilities
  * @param interfaceClass The interface to find implementations for
  * @param basePackage The base package to scan (e.g. "com.yourcompany").
- * Defaults to be the first 2 parts of the interface name
+ * Defaults to the first 2 parts of the interface name
  * @return List of classes that implement the given interface
  */
 fun <T> findImplementationsOnClasspath(

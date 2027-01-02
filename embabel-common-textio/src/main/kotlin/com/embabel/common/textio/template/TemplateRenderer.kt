@@ -33,7 +33,7 @@ interface TemplateCompiler {
  * Object that can render templates with a model. Methods throw unchecked exceptions if
  * the template is not found or is invalid. The exceptions defined in this interface will
  * wrap exceptions from an underlying implementation.
- * "loaded" methods load Spring Resource's,
+ * "loaded" methods load Spring Resources,
  * while "literal" methods take a string literal
  */
 interface TemplateRenderer : TemplateCompiler {
